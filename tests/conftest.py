@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Shared pytest setup. All fixtures are synthetic and offline."""
 from __future__ import annotations
 

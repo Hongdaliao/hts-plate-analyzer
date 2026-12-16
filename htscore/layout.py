@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """板布局 / 对照孔位定义。
 
 四种模式（支持 96 / 384 / 1536 等任意行列板型，默认对照列随板宽自动推导）：

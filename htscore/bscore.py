@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """B-score：行 × 列双向中位数迭代校正（median polish），压边缘效应与系统性漂移。
 
 经典定义（Plate & Li 2001）：对每块板的 Sample 孔矩阵做双向中位数分解

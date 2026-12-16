@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """酶标仪板读数解析。
 
 支持三种输入格式（板型自动识别，96 / 384 / 1536 等）：

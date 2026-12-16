@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """命中化合物的化学空间分析：Morgan 指纹 → PCA 降维。
 
 不依赖 sklearn：用协方差矩阵特征分解求主成分（背景库上万条也不慢）。

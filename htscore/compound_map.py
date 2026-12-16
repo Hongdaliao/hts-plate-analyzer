@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """化合物库加载与「板文件 ↔ 库板」配对。"""
 from __future__ import annotations
 

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """原生 Qt 绘制的板热图与布局预览（不依赖 Web 引擎，滚动缩放顺滑）。"""
 from __future__ import annotations
 

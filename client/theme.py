@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """V2 界面主题：浅色 + 靛蓝主色（数据工具风格）。
 
 设计规范（调研结论的落地）：

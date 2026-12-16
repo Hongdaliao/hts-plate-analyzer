@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """HTS 板数据分析 · 原生桌面客户端入口。
 
     python main.py            # 开发运行

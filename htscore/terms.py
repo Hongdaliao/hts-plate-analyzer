@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """命中方向 → 报告术语映射（单一来源）。
 
 down  = 信号降低（抑制）：效应量是**抑制率** inhibition_pct，越高越强，中性值 50%

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """PyInstaller packaging helper for a Windows onedir build.
 
     python -m pip install -r requirements-dev.txt

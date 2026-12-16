@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """命中化合物结构聚类：Morgan 指纹 + Tanimoto 距离 + Butina 聚类。
 
 把命中归成骨架家族：同一家族 = 距离小于 cutoff 的化合物群，

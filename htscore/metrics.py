@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """板指标计算：归一化、抑制率、z-score、Z' 等质控量。"""
 from __future__ import annotations
 

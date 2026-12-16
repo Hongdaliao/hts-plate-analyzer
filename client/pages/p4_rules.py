@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """④ 分析规则：归一化方式、命中方向与阈值。"""
 from __future__ import annotations
 

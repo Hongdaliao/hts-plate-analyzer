@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """会话状态：界面各步骤共享的数据，不依赖任何 UI 框架。"""
 from __future__ import annotations
 

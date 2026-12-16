@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """命中判定。支持多种阈值模式，界面可切换。"""
 from __future__ import annotations
 

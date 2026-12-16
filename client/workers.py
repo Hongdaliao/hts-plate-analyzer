@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """后台工作线程：把耗时的计算放到子线程，通过信号回传进度与结果。
 
 界面线程只接收信号，绝不在主线程里调用 htscore.pipeline.run，

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """生成程序图标：384 孔板网格 + 少量高亮孔，简洁、在 16px 下仍可辨认。"""
 from __future__ import annotations
 

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """批处理流水线：解析 → 布局 → 合并化合物 → 计算指标 → 判命中 → 出报告。"""
 from __future__ import annotations
 

@@ -176,7 +176,8 @@ This is the author's independent research-software project. The original
 calculation core was developed for the author's earlier Streamlit prototype;
 the native desktop client in `client/` wraps that core in a local PySide6
 workflow. The public release keeps the source in one tree so results can be
-audited and reproduced.
+audited and reproduced. Original Python source carries the 2026 copyright and
+`GPL-3.0-or-later` SPDX notice of the author listed in [`AUTHORS.md`](AUTHORS.md).
 
 The software implements published HTS concepts but has not been certified as
 medical or diagnostic software. See [Validation and limitations](#validation-and-limitations).

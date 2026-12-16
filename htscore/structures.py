@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """化合物与片段的 2D / 3D 结构渲染。
 
 2D 用 rdkit 的 SVG 绘制器，内联进 HTML，完全离线自包含。

@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """报告中英对照：把生成好的中文 HTML 翻成英文（术语用标准 HTS 说法）。
 
 做法：对最终 HTML 文本做「最长优先」的短语替换 + 少量数字模式正则。

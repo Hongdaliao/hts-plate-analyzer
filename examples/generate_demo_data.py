@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Generate synthetic 96/384/1536-well demo plates and a compound library.
 
 The values are simulated. They are intended for testing and for trying the

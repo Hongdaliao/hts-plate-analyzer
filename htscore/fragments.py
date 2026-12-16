@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """命中化合物的化学片段富集分析（rdkit）。
 
 两档粒度：

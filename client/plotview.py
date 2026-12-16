@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """在内嵌 WebEngine 里渲染 plotly 图（本地 HTML，不联网、不开端口）。"""
 from __future__ import annotations
 

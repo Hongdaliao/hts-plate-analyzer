@@ -27,4 +27,5 @@ build.
   export, Excel result workbooks, SDF structures, and self-contained reports.
 - Public-preparation changes: removed internal-only report wording and project
   placeholders, added curated documentation, pinned dependencies, license and
-  third-party notices, synthetic demo-data tests, and CI.
+  third-party notices, synthetic demo-data tests, CI, and per-file copyright /
+  SPDX headers.

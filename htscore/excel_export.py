@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """结果 Excel 导出（LHD 风格，但列名统一 + 内置公式说明页）。
 
 列名口径（与报告、工作簿一致）：

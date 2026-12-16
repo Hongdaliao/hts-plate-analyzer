@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """PAINS / BRENK / NIH 假阳性告警（rdkit FilterCatalog）。
 
 HTS 初筛命中的标准清洗步骤：泛 assay 干扰物（聚集诱导、荧光淬灭、

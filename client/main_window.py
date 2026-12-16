@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """主窗口：顶栏 + 左侧步骤栏 + 右侧页面堆叠 + 底部状态栏。"""
 from __future__ import annotations
 

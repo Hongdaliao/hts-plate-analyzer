@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Hongda Liao
+# SPDX-License-Identifier: GPL-3.0-or-later
 """HTML 报告生成（Plotly 交互图 + 自包含静态页）。"""
 from __future__ import annotations
 

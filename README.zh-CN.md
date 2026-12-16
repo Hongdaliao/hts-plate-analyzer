@@ -104,6 +104,13 @@ python build_exe.py --clean
   不要执行来源不可信的公式。见 [`SECURITY.md`](SECURITY.md)。
 - 3D 构象生成耗时较长，大命中集应限制 3D 数量或关闭该选项。
 
+## 作者与版权
+
+本项目由 **廖宏达（Hongda Liao，[@Hongdaliao](https://github.com/Hongdaliao)）**
+独立创作，版权归作者所有。原始 Python 源文件带有版权与
+`GPL-3.0-or-later` 的 SPDX 声明，详见 [`AUTHORS.md`](AUTHORS.md)。第三方组件
+保留各自的版权与许可证。
+
 ## 贡献
 
 欢迎提交可复现的缺陷报告、文档修订与聚焦的 Pull Request。开始前请阅读
