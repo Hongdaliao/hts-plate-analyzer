@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use HTS Plate Analyzer in your research, please cite this software."
+type: software
+title: "HTS Plate Analyzer"
+abstract: >-
+  Offline desktop software for quality control, normalization, hit calling,
+  chemical-space and scaffold analysis, and bilingual reporting of
+  high-throughput screening plate data.
+authors:
+  - family-names: Liao
+    given-names: Hongda
+version: 4.3.0
+date-released: 2026-12-16
+license: GPL-3.0-or-later
+repository-code: "https://github.com/Hongdaliao/hts-plate-analyzer"
+keywords:
+  - high-throughput screening
+  - hit calling
+  - plate quality control
+  - cheminformatics
+  - RDKit
+  - research software

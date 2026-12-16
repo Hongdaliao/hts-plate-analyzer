@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+.coverage
+htmlcov/
+
+# Local build outputs (never commit operating-system binaries or caches)
+build/
+dist/
+dist_*/
+*.spec
+*.exe
+*.pdb
+*.manifest
+
+# Local analysis output, logs and private screening data
+out/
+output/
+outputs/
+hts_output*/
+*.log
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Test, icon generation and Windows packaging tools.
+pytest==9.0.3
+PyInstaller==6.22.3
