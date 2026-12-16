@@ -9,4 +9,4 @@ recursive-include tests *.py
 recursive-include tools *.py
 recursive-include LICENSES *
 recursive-include assets *.ico *.png
-recursive-include htscore/_vendor *.js *.txt *.md
+recursive-include htscore/_vendor *.js
